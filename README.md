@@ -18,50 +18,49 @@ public class Developer {
     String role       = "Full-Stack Web & Java Developer";
     String location   = "Uzbekistan 🇺🇿";
     String[] stack    = {"Java", "Python", "HTML/CSS", "JavaScript", "Arduino"};
-    String status     = "Yangi g'oyalarni ishlaydigan kodga aylantirmoqdaman 🚀";
+    String status     = "Turning new ideas into working code 🚀";
 
     public static void main(String[] args) {
-        System.out.println("Kod yozish — bu san'at!");
+        System.out.println("Coding is an art!");
     }
 }
 ```
 
 ---
 
-### 🛠️ Texnologiyalar (Tech Stack)
+### 🛠️ Tech Stack
 
-| Yo'nalish | Texnologiyalar | Daraja |
+| Category | Technologies | Proficiency |
 | :--- | :--- | :--- |
-| **Backend & Dasturlash** | `Java`, `Python` | 🟩🟩🟩🟩⬜ |
+| **Backend & Programming** | `Java`, `Python` | 🟩🟩🟩🟩⬜ |
 | **Frontend & Web** | `HTML5`, `CSS3`, `JavaScript` | 🟩🟩🟩🟩⬜ |
 | **Hardware & IoT** | `Arduino`, `C++ (Basics)` | 🟩🟩🟩⬜⬜ |
-| **Vositalar (Tools)** | `Git`, `GitHub`, `VS Code`, `IntelliJ IDEA` | 🟩🟩🟩🟩⬜ |
+| **Tools & Platforms** | `Git`, `GitHub`, `VS Code`, `IntelliJ IDEA` | 🟩🟩🟩🟩⬜ |
 
 ---
 
-### 🎯 Hozirgi maqsadlarim
+### 🎯 Current Goals
 
-- [x] GitHub profilni kreativ tarzda yaratish
-- [x] Java va algoritmlar bo'yicha bilimlarni mustahkamlash
-- [ ] Keng qamrovli veb-loyihalar va aqlli qurilmalar (IoT) yaratish
-- [ ] Open-source loyihalarga hissa qo'shish
+- [x] Create a creative GitHub profile README
+- [x] Strengthen knowledge in Java and algorithms
+- [ ] Build full-scale web projects and smart IoT devices
+- [ ] Contribute to open-source projects
 
 ---
 
 <details>
-<summary><b>💡 Qiziqarli faktlar (Bosib ko'ring)</b></summary>
+<summary><b>💡 Fun Facts (Click to expand)</b></summary>
 <br>
 
-- ⚡ **Sevimli mashg'ulot:** Murakkab masalalarga oddiy va chiroyli yechim topish.
-- 💻 **Ish muhiti:** Qora fon (Dark Mode) + Minimalizm.
-- 🚀 **Shiorim:** *"Har bir katta loyiha bitta qator koddan boshlanadi."*
+- ⚡ **Favorite Activity:** Finding simple and elegant solutions to complex problems.
+- 💻 **Workspace Vibe:** Dark Mode + Minimalism.
+- 🚀 **Motto:** *"Every great project starts with a single line of code."*
 
 </details>
 
 ---
 
-### 📬 Bog'lanish uchun
+### 📬 Connect With Me
 
 > 💬 **Telegram:** `@shokh.it`  
 > 💻 **GitHub:** `shohruhuktamov337-ux`
-
