@@ -62,5 +62,5 @@ public class Developer {
 
 ### 📬 Connect With Me
 
-> 💬 **Telegram:** `@shokh.it`  
-> 💻 **GitHub:** `shohruhuktamov337-ux`
+> 💬 **Telegram:** `@shokhit`  
+> 📸 **Instagram:** `@shokh.it`
